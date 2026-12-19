@@ -248,4 +248,3 @@
 
 // console.log(calculateRectangle(10, 5));
 
- 
