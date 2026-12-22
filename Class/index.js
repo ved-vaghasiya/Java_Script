@@ -259,3 +259,147 @@
 //     }
 // }
 // class chi
+
+
+
+//ex-11:
+// class Animal {
+//     makeSound() {
+//         console.log("Some animals make a sound");
+//     }
+// }
+
+// class Dog extends Animal {
+//     makeSound() {
+//         super.makeSound();
+//         console.log("Dog Barks!!!");
+//     }
+// }
+
+// class Cat extends Animal {
+//     makeSound() {
+//         super.makeSound();
+//         console.log("Cat meows!!!");
+//     }
+// }
+
+// let dog1 = new Dog();
+// let cat1 = new Cat();
+
+// dog1.makeSound();
+// cat1.makeSound();
+
+
+//ex-12....
+// class payment{
+//     ProcessPayment(){
+//         console>console.log('Pay the frees!');
+        
+//     }
+// }
+// class UPI extends payment{
+//     ProcessPayment(){
+//         console.log('Pay frees in Upi!')
+//     }
+// }
+// class CreditCard extends payment{
+//     ProcessPayment(){
+//         console.log('Pay frees in CreditCar!')
+//     }
+// }
+// let s1 = new UPI()
+// s1.ProcessPayment()
+// let s2 = new CreditCard()
+// s2.ProcessPayment()
+
+
+
+
+// ex-13
+
+// class Notification{
+//     send(){
+//         console.log("Notification processing....")
+//     }
+// }
+// class EmailNotifications extends Notification{
+//     send(){
+//         super.send()
+//         console.log("Email Notification send ....")
+//     }
+// }
+
+// new EmailNotifications().send()
+
+
+//ex-14...
+
+class Person{
+    info(){
+        crossOriginIsolated.log("hi i am person ")
+    }
+}
+
+// class Employee extends Person{
+//     details(){
+//         console.log("Hi i am Employee")
+//     }
+// }
+
+// class Manager extends Person{
+//     details(){
+//         console.log("hi i am employee ")
+//     }
+// }
+
+
+//ex-14..
+
+// class Employee extends Person {
+//     constructor(name, age, employeeId, salary) {
+//         super(name, age);
+//         this.employeeId = employeeId;
+//         this.salary = salary;
+//     }
+// }
+
+// class Manager extends Employee {
+//     constructor(name, age, employeeId, salary, teamSize) {
+//         super(name, age, employeeId, salary);
+//         this.teamSize = teamSize;
+//     }
+// }
+
+// console.log(new Employee("Vikarant", 45, 101, 120000).name);
+
+
+//ex-15..
+
+
+// class shape{
+//     calculateArea(){
+//         console.log("Calculating the Area")
+//     }
+// }
+
+// class Cricle extends shape{
+//     calculateArea(r){
+//         return Math.PI*(r**2)
+//     }
+// }
+
+
+// class Rectangle extends shape  {
+//     calculateArea(l,b){
+//         return (l*b)
+//     }
+// }
+
+// console.log(new Cricle().calculateArea(5))
+// console.log(new Rectangle().calculateArea(7,8))
+
+
+
+// class =>  blueprint ; concstructor and method 
+
+// Object => Instance of class ; prop
